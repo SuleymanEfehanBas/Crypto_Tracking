@@ -1,6 +1,6 @@
 # Kripto Takip Uygulaması
 
-Bu proje, CoinGecko API'sini kullanarak popüler kripto paraların fiyatlarını takip etmenizi sağlayan basit bir web uygulamasıdır. Flask ile geliştirilmiştir ve modern bir arayüze sahiptir.
+Bu proje, CoinGecko API'sini kullanarak popüler kripto paraların fiyatlarını takip etmenizi sağlayan basit bir web uygulamasıdır. Flask ile geliştirilmiştir.
 
 ## Özellikler
 - CoinGecko API'den ilk 10 kripto parayı (market cap'e göre) listeler
